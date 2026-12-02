@@ -4,6 +4,7 @@ import type { Metadata } from "next";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import QuoteForm from "@/components/QuoteForm";
+import { pageSeoByPath } from "@/content/seo-pages";
 import { allServices, serviceGroups, company, process, cities, hero } from "@/content/site";
 
 export function generateStaticParams() {
@@ -12,10 +13,19 @@ export function generateStaticParams() {
 
 export function generateMetadata({ params }: { params: { slug: string } }): Metadata {
   const s = allServices.find(x => x.slug === params.slug);
+  const customSeo = pageSeoByPath[`/services/${params.slug}`];
+
+  if (customSeo) {
+    return {
+      title: customSeo.title,
+      description: customSeo.description,
+    };
+  }
+
   if (!s) return {};
   return {
-    title: `${s.name} in Ontario — Homsify`,
-    description: `${s.short} Homsify serves London, Windsor, Kitchener, Sarnia and Chatham-Kent. Free written quotes for residential, commercial and public-sector property. Open 24/7.`,
+    title: `${s.name} in Ontario – Homsify`,
+    description: `${s.short} Homsify serves London, Windsor, Kitchener, Sarnia and Chatham-Kent. Free written quotes for residential, commercial and public-sector projects.`,
   };
 }
 
