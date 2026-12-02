@@ -21,10 +21,10 @@ export default function SeasonBand() {
       <div className="season__in">
         <div>
           <p className="eyebrow">Right now</p>
-          <h2 className="dsp dsp--sm" id="seasonHead">{MONTHS[month - 1]} — booking now</h2>
+          <h2 className="dsp dsp--sm" id="seasonHead">{MONTHS[month - 1]} — Book Winter Snow & Ice Management in Ontario</h2>
           <p className="lede" style={{ marginTop: 12 }}>
-            Property work in Ontario runs on a calendar. These are the services
-            we&rsquo;re scheduling this month.
+            Homsify is booking snow plowing, shovelling, salting and snow hauling contracts for Ontario. 
+            Secure your seasonal contract early to guarantee priority service after every snowfall.
           </p>
         </div>
         <div className="season__list">
