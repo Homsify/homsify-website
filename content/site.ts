@@ -251,8 +251,8 @@ export const quoteForm = {
 };
 
 export const seo = {
-  title: "Homsify — Property Maintenance, Renovation & Services | Ontario",
+  title: "Property Maintenance & Renovation in Ontario | Homsify",
   description:
-    "One contractor for every property need in Ontario. Renovations, painting, flooring, bathtub reglazing, landscaping, snow removal, asphalt, cleaning, junk removal and moving. Residential, commercial and public sector. Free quotes.",
+    "Homsify provides property maintenance, home renovations, repairs and commercial projects across Ontario with one dedicated project manager. Get a free quote.",
   url: "https://homsify.ca",
 };
