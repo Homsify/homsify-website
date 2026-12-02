@@ -18,7 +18,7 @@ export const px = (id: number, w = 1600) =>
 
 export const company = {
   name: "Homsify",
-  tagline: "Property maintenance, renovation and services",
+  tagline: "Property Maintenance & Renovation Contractor In Ontario",
   phone: "226-386-4012",
   phoneHref: "tel:+12263864012",
   email: "info@homsify.ca",
@@ -37,22 +37,22 @@ export const company = {
 export const hero = {
   eyebrow: "Property maintenance & renovation · Ontario",
   // The word wrapped in <em> renders in gold
-  titleHtml: "One Call for <em>Everything</em> Your Property Needs",
+  titleHtml: "Professional Property Maintenance & Renovation Services in Ontario",
   subtitle:
-    "From a leaking tap to a full renovation — Homsify handles all of it. One project manager, one written quote, one invoice, for residential, commercial and public-sector property across Ontario.",
-  ctaPrimary: { label: "Get a free quote", href: "#quote" },
-  ctaSecondary: { label: "See our services", href: "#services" },
+    "Homsify is an Ontario property maintenance and renovation contractor that manages every trade under one project manager, one fixed-price written quote and one invoice. We serve homeowners, landlords, businesses and public-sector clients, from a leaking tap to a full home renovation.",
+  ctaPrimary: { label: "Get a Free Renovation Quote", href: "#quote" },
+  ctaSecondary: { label: "Explore Our Services", href: "#services" },
   slides: [
-    { src: px(36153946, 1900), alt: "Homsify painting crew finishing an interior" },
+    { src: px(36153946, 1900), alt: "Homsify contractors checking a wall with a level during an Ontario renovation project" },
     { src: px(8470030, 1900), alt: "New construction walkthrough with the property owner" },
-    { src: px(5691550, 1900), alt: "Window and door installation in progress" },
+    { src: px(5691550, 1900), alt: "Homsify contractors checking a wall with a level during an Ontario renovation project" },
     { src: px(8487725, 1900), alt: "Homsify crew member on a renovation site" },
   ],
   stats: [
-    { value: "23", label: "Services in-house" },
-    { value: "24/7", label: "Always available" },
-    { value: "Free", label: "On-site estimates" },
-    { value: "2 yr", label: "Workmanship warranty" },
+    { value: "23", label: "In-House Trades and Services" },
+    { value: "24/7", label: "Availability for Urgent Repairs" },
+    { value: "Free", label: "On-Site Estimates, No Obligation" },
+    { value: "2 yr", label: "Written Workmanship Warranty" },
   ],
 };
 
@@ -129,18 +129,18 @@ export const allServices: Service[] = serviceGroups.flatMap((g) => g.services);
 /* --------------------------------------------------------------------------- */
 
 export const about = {
-  eyebrow: "Who we are",
-  title: "One Contractor.<br>Every Trade.",
+  eyebrow: "About Homsify",
+  title: "Why Choose Homsify for Renovation and Construction Services?",
   body:
-    "Homsify exists to end the contractor scramble. Instead of chasing five trades for one property, you get a single project manager, a written fixed quote, and crews we employ and stand behind — the same standard whether it's a downtown condo, a retail plaza, or a municipal facility.",
+    "Homsify is an Ontario general contractor and property maintenance company that replaces five separate trades with one accountable team. You get a single project manager, a written fixed-price quote and crews we employ ourselves, so the standard stays the same on a downtown condo, a retail plaza or a municipal building.",
   image: px(8470047, 1100),
-  imageAlt: "Homsify project manager reviewing plans on site",
+  imageAlt: "Homsify project manager and contractor inspecting a freshly renovated interior in Ontario",
   badge: { value: "23", label: "Services under one roof" },
   points: [
-    "One project manager from quote to walkthrough",
-    "Written fixed-price quotes that hold",
-    "Fully insured and WSIB covered crews",
-    "Two-year written workmanship warranty",
+    "Dedicated project manager from quote to final walkthrough",
+    "Fixed-price written quotes that hold, with no surprise add-ons",
+    "Fully insured, WSIB-covered in-house crews",
+    "2-year written workmanship warranty on completed work",
   ],
 };
 
