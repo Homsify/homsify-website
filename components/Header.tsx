@@ -9,7 +9,7 @@ const LINKS: [string, string][] = [
   ["/#work", "Work"], ["/#areas", "Where we work"], ["/#about", "About"], ["/blog", "Blog"]
 ];
 
-export default function Header() {
+export default function Header({ showNav = true }: { showNav?: boolean }) {
   const [open, setOpen] = useState(false);
   const [solid, setSolid] = useState(false);
 
@@ -27,9 +27,11 @@ export default function Header() {
       <header className={`hdr${solid ? " solid" : ""}`}>
         <div className="hdr__in">
           <Link href="/" className="hdr__logo" aria-label="Homsify home"><Logo height={34} /></Link>
-          <nav className="nav" aria-label="Primary">
-            {LINKS.map(([href, label]) => <Link key={href} href={href}>{label}</Link>)}
-          </nav>
+          {showNav && (
+            <nav className="nav" aria-label="Primary">
+              {LINKS.map(([href, label]) => <Link key={href} href={href}>{label}</Link>)}
+            </nav>
+           )}
           <div className="hdr__cta">
             <a className="hdr__tel" href={company.phoneHref}>{company.phone}</a>
             <Link className="btn" href="/#quote">Get a quote</Link>
