@@ -149,39 +149,39 @@ export const sectors = [
     slug: "residential",
     title: "Residential",
     image: px(7218568, 900),
-    body: "Homeowners, landlords and property managers who want one number to call for everything from a leaking tap to a full gut renovation.",
-    points: ["Renovations & additions", "Seasonal grounds care", "Tenant turnover packages", "Repairs and handyman work"],
+    body: "Homeowners, landlords and property managers get one number to call for everything from a leaking tap to a full home renovation",
+    points: ["Home renovations & additions", "Seasonal lawn care & landscaping", "Tenant turnover packages", "Repairs & handyman services"],
   },
   {
     slug: "commercial",
     title: "Commercial",
     image: px(8293640, 900),
-    body: "Retail, office, industrial and multi-unit sites needing scheduled maintenance and after-hours work that doesn't disturb operations.",
-    points: ["Scheduled maintenance contracts", "Parking lot & asphalt programs", "Tenant fit-outs", "Janitorial & waste"],
+    body: "Scheduled maintenance and after-hours work for retail, office, industrial and multi-unit sites, planned so it never disrupts your operations.",
+    points: ["Scheduled maintenance contracts", "Parking lot & asphalt programs", "Tenant fit-outs", "Janitorial & waste removal"],
   },
   {
     slug: "public-sector",
     title: "Public sector",
     image: px(8470030, 900),
-    body: "Municipalities, schools, healthcare and non-profits. Fully insured, WSIB covered, with procurement-ready documentation and tendering support.",
+    body: "Procurement-ready documentation and tender support for municipalities, schools, healthcare facilities and non-profits. Fully insured and WSIB covered.",
     points: ["RFP & tender submissions", "Screened crews", "Accessibility retrofits", "Facility maintenance"],
   },
 ];
 
 export const process = [
-  { n: "01", title: "Tell us the property", body: "Send the address, the sector, and what needs doing. A project manager reads it — not an auto-responder." },
-  { n: "02", title: "Site visit & fixed quote", body: "We attend, measure, and return a written itemised quote with a fixed price and a start date. Free, no obligation." },
-  { n: "03", title: "Scheduled and crewed", body: "One project manager, a schedule with real dates, and crews we employ. Site protection and disposal are in-scope." },
-  { n: "04", title: "Walkthrough & warranty", body: "We walk the finished work with you, close the punch list before invoicing, and back it with a two-year warranty." },
+  { n: "01", title: "Tell Us About Your Property", body: "Send your address, property type and the work you need. A project manager reads every request personally, so you never deal with an auto-responder." },
+  { n: "02", title: "Free Site Visit & Fixed-Price Quote", body: "We visit, measure and return an itemized written quote with a fixed price and a start date. Estimates are free with no obligation." },
+  { n: "03", title: "Scheduled, Insured Crews", body: "One project manager coordinates a schedule with real dates and the crews we employ. Site protection and waste disposal are included in scope." },
+  { n: "04", title: "Final Walkthrough & 2-Year Warranty", body: "We walk the finished work with you, close the punch list before invoicing, and back it with a 2-year written workmanship warranty." },
 ];
 
 export const projects = [
-  { title: "Century home full renovation", sector: "Residential", location: "London", image: px(3615725, 1000) },
-  { title: "Plaza parking lot & asphalt program", sector: "Commercial", location: "Chatham-Kent", image: px(8470046, 1000) },
-  { title: "Community centre accessibility retrofit", sector: "Public sector", location: "Sarnia", image: px(8470795, 1000) },
-  { title: "Kitchen and main floor remodel", sector: "Residential", location: "Kitchener", image: px(4567374, 1000) },
-  { title: "12-unit turnover and repaint", sector: "Commercial", location: "Windsor", image: px(5691679, 1000) },
-  { title: "Seasonal grounds and snow contract", sector: "Commercial", location: "London", image: px(5691693, 1000) },
+  { title: "Century Home Full Renovation in London, Ontario", body:"Whole-home renovation of a heritage property, managed by one project manager.", sector: "Residential", location: "London", image: px(3615725, 1000) },
+  { title: "Retail Plaza Parking Lot & Asphalt Repair in Chatham-Kent", body:"Crack filling, resurfacing and line painting for a commercial plaza", sector: "Commercial", location: "Chatham-Kent", image: px(8470046, 1000) },
+  { title: "Community Centre Accessibility Retrofit in Sarnia", body:"Accessibility upgrades completed for a public facility to procurement standards.", sector: "Public sector", location: "Sarnia", image: px(8470795, 1000) },
+  { title: "Kitchen & Main Floor Remodel in Kitchener", body:"Full kitchen and main-floor remodel finished on a fixed price and schedule.", sector: "Residential", location: "Kitchener", image: px(4567374, 1000) },
+  { title: "12-Unit Property Turnover & Repaint in Windsor", body:"Between-tenant repairs, paint and cleaning across 12 units to cut vacancy time.", sector: "Commercial", location: "Windsor", image: px(5691679, 1000) },
+  { title: "Seasonal Grounds Care & Snow Removal Contract in London", body:"Year-round grounds maintenance and winter snow plowing for a commercial site.", sector: "Commercial", location: "London", image: px(5691693, 1000) },
 ];
 
 /** The five largest cities in the region, London included. */
@@ -198,12 +198,49 @@ export const testimonials = [
   { quote: "The quote was fixed, itemised, and it held. That almost never happens on a century home.", name: "Priya Raman", role: "Homeowner, London" },
   { quote: "Documentation was procurement-ready on the first submission, and their crews were screened before they set foot on site.", name: "J. Whitfield", role: "Facilities lead, municipal client" },
 ];
-
+export const faqs = [
+  {
+    q: "What does Homsify do?",
+    a: "Homsify is an Ontario property maintenance and renovation contractor. We handle 23 services, including kitchen and bathroom renovations, basement finishing, painting, flooring, plumbing, electrical, roofing, landscaping and snow removal, all under one project manager, one fixed-price quote and one invoice."
+  },
+  {
+    q: "Does Homsify give free estimates?",
+    a: "Yes. Homsify provides free on-site estimates with no obligation. We visit the property, measure the work and return an itemized, fixed-price written quote with a start date. A project manager replies to every request within one business day, usually the same day."
+  },
+  {
+    q: "Is Homsify insured and WSIB covered?",
+    a: "Yes. Homsify is fully insured, and our crews are WSIB covered across residential, commercial and public-sector projects. This protects property owners from liability if an accident or damage occurs on site."
+  },
+  {
+    q: "Does Homsify offer a warranty on its work?",
+    a: "Yes. Every completed project is backed by a 2-year written workmanship warranty. We also walk the finished work with you and close the punch list before we invoice."
+  },
+  {
+    q: "Which areas in Ontario does Homsify serve?",
+    a: "Homsify serves southwestern Ontario, including London, Windsor, Kitchener, Sarnia and Chatham-Kent, and takes on commercial and public-sector projects across the province. Call 226-386-4012 to confirm service in your city."
+  },
+  {
+    q: "Can Homsify handle multiple trades on one project?",
+    a: "Yes. This is what Homsify is built for. Instead of hiring separate plumbers, electricians, painters and flooring installers, you get one project manager, one schedule and one invoice for every trade on the job."
+  },
+  {
+    q: "Does Homsify work with commercial and public-sector clients?",
+    a: "Yes. Homsify provides scheduled maintenance, tenant fit-outs and parking lot programs for commercial sites, plus RFP and tender support with procurement-ready documentation for municipalities, schools, healthcare facilities and non-profits."
+  },
+  {
+    q: "Is Homsify available for emergency or urgent repairs?",
+    a: "Homsify is available 24/7. Call 226-386-4012 for urgent repairs such as leaks or electrical issues."
+  },
+  {
+    q: "How much does a renovation cost in Ontario?",
+    a: "Cost depends on the size, materials and trades involved. Homsify gives a free, itemized, fixed-price written quote after a site visit, so you know the full cost before work starts and the price holds. Request a free quote to get an exact number for your property."
+  }
+];
 export const quoteForm = {
-  eyebrow: "Request a quote",
-  title: "Let&rsquo;s Start<br>Your Project",
+  eyebrow: "Free Quote",
+  title: "Get a Free Quote for Renovation and Maintenance in Ontario",
   lede:
-    "Send the details once. A project manager reviews every request personally and replies within one business day — usually the same day. Free estimates, no obligation, no call centre.",
+    "Request a free, no-obligation, fixed-price quote from Homsify. Tell us about your property once, and a project manager will review your request and reply within one business day, usually the same day. No call centre, no auto-responder.",
   propertyTypes: ["Residential", "Commercial", "Public sector / institutional", "Multi-residential"],
   budgets: ["Under $2,500", "$2,500 – $10,000", "$10,000 – $50,000", "$50,000 – $250,000", "$250,000+", "Not sure yet"],
   timelines: ["Urgent — as soon as possible", "Within 2 weeks", "Within 1–3 months", "3+ months", "Planning / budgeting"],
