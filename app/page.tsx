@@ -7,7 +7,7 @@ import QuoteForm from "@/components/QuoteForm";
 import Reveal from "@/components/Reveal";
 import {
   company, hero, about, sectors, process, projects,
-  cities, testimonials, serviceGroups,
+  cities, testimonials, faqs, serviceGroups,
 } from "@/content/site";
 
 const Tick = () => (
@@ -62,7 +62,7 @@ export default function Home() {
               <ul className="ticks">
                 {about.points.map(p => <li key={p}><Tick />{p}</li>)}
               </ul>
-              <Link className="btn btn--outline" href="#quote" style={{ marginTop: 30 }}>Get a free quote</Link>
+              <Link className="btn btn--outline" href="#quote" style={{ marginTop: 30 }}> Get Your Free On-Site Quote</Link>
             </Reveal>
           </div>
         </div>
@@ -77,12 +77,12 @@ export default function Home() {
           <div className="sec__head">
             <div>
               <p className="eyebrow">What we do</p>
-              <h2 className="dsp" style={{ marginTop: 16 }}>Twenty-Three Services.<br />One Contract.</h2>
+              <h2 className="dsp" style={{ marginTop: 16 }}>23 Property Services.<br />One Trusted Partner.</h2>
             </div>
             <p className="lede">
-              Every trade below is scoped, scheduled and warrantied by {company.name}.
-              Combine as many as the property needs — you still get one project
-              manager and one invoice.
+              Access 23 home renovation, property repair and maintenance services across Ontario under one contract. 
+              From kitchen and bathroom remodeling to flooring and snow removal, 
+              every project comes with one dedicated project manager and one consolidated invoice.
             </p>
           </div>
           {serviceGroups.map(g => (
@@ -110,11 +110,11 @@ export default function Home() {
           <div className="sec__head">
             <div>
               <p className="eyebrow">Who we serve</p>
-              <h2 className="dsp" style={{ marginTop: 16 }}>Built for Anyone<br />Responsible for a Building.</h2>
+              <h2 className="dsp" style={{ marginTop: 16 }}>Property Services for <br>Every Building Owner & Manager</br> </h2>
             </div>
             <p className="lede">
-              The scope changes. The standard doesn&rsquo;t. {company.name} is fully
-              insured and WSIB covered across all three sectors.
+              From residential renovations and property maintenance to commercial and public-sector projects, 
+              every job is handled by fully insured, WSIB-covered crews committed to quality, safety and reliable service across Ontario.
             </p>
           </div>
           <div className="sectors">
@@ -128,7 +128,7 @@ export default function Home() {
                   <h3>{s.title}</h3>
                   <p>{s.body}</p>
                   <ul>{s.points.map(p => <li key={p}>{p}</li>)}</ul>
-                  <Link className="sector__link" href="#quote">{s.title} quote →</Link>
+                  <Link className="sector__link" href="#quote"> Get a {s.title} quote →</Link>
                 </div>
               </article>
             ))}
@@ -141,12 +141,12 @@ export default function Home() {
         <div className="wrap">
           <div className="sec__head">
             <div>
-              <p className="eyebrow">How it works</p>
-              <h2 className="dsp" style={{ marginTop: 16 }}>Four Steps, and a<br />Date on the Calendar.</h2>
+              <p className="eyebrow">Our Process</p>
+              <h2 className="dsp" style={{ marginTop: 16 }}>How Does Homsify Work?<br>Our 4-Step Contractor Process.</br> </h2>
             </div>
             <p className="lede">
-              No vague ranges, no &ldquo;we&rsquo;ll get back to you.&rdquo; Every project
-              follows the same sequence, from a tap repair to a municipal retrofit.
+              From minor home repairs to large-scale commercial and municipal projects, every job follows a consistent process focused on clear communication, 
+              reliable scheduling, quality workmanship and a two-year written warranty. 
             </p>
           </div>
           <div className="steps">
@@ -166,12 +166,12 @@ export default function Home() {
         <div className="wrap">
           <div className="sec__head">
             <div>
-              <p className="eyebrow">Selected work</p>
-              <h2 className="dsp" style={{ marginTop: 16 }}>Recent Projects</h2>
+              <p className="eyebrow">Our Work</p>
+              <h2 className="dsp" style={{ marginTop: 16 }}>Our Renovation & Property Maintenance Projects </h2>
             </div>
             <p className="lede">
-              A cross-section of a year — century homes, retail plazas, municipal
-              facilities and everything between.
+               See completed Homsify projects in London, Windsor, Kitchener, Sarnia and Chatham-Kent, 
+              from century-home renovations to retail plaza parking lots and municipal accessibility retrofits.
             </p>
           </div>
           <div className="work">
@@ -204,16 +204,31 @@ export default function Home() {
         </div>
       </section>
 
+      <section id="faq" aria-labelledby="faqHead">
+        <div>
+          <h2 id="faqHead">Frequently Asked Questions</h2>
+        </div>
+        <div>
+           {faqs.map((item) => (
+             <details key={item.q}>
+               <summary>{item.q}</summary>
+               <p>{item.a}</p>
+             </details>
+           ))}
+        </div>
+      </section>
+
       {/* ── WHERE WE WORK ────────────────────────────────────── */}
       <section className="sec places" id="areas">
         <div className="wrap">
           <div className="places__in">
             <div>
-              <p className="eyebrow">Where we work</p>
-              <h2 className="dsp" style={{ marginTop: 16 }}>Based in Ontario.</h2>
+              <p className="eyebrow">Service Areas</p>
+              <h2 className="dsp" style={{ marginTop: 16 }}>Property Renovation & Maintenance Services Across Ontario </h2>
               <p className="lede" style={{ marginTop: 22 }}>
-                Our crews work out of London and cover the major centres across the
-                region. Somewhere else in Ontario? Ask anyway — for larger contracts we travel.
+                Get reliable home renovation, property repair and maintenance services across Southwestern Ontario, 
+                including London, Windsor, Kitchener, Sarnia and Chatham-Kent. Larger commercial and public-sector projects are also available
+                province-wide. Call 226-386-4012 to confirm service availability in your area
               </p>
               <Link className="btn btn--outline" href="#quote" style={{ marginTop: 28 }}>Check my address</Link>
             </div>
