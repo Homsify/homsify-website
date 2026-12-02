@@ -5,6 +5,8 @@ export interface BlogPost {
   title: string;
   publishedAt: string;
   excerpt: string;
+  image?: string;
+  imageAlt?: string;
   sections: {
     heading?: string;
     paragraphs?: string[];
@@ -24,7 +26,7 @@ export const blogPosts: BlogPost[] = [
     metaTitle: "How to Choose a Renovation Company in Ontario (2026)",
     metaDescription:
       "Hiring a renovation company in Ontario? Check licences, WSIB, contracts, deposits, permits and quotes. A 2026 checklist with red flags.",
-    image: "images/renovation-ontario.webp",
+    image: "/images/renovation-ontario.webp",
     imageAlt: "Home renovation company in Ontario",
     title: "How to Choose the Best Renovation Company in Ontario in 2026",
     publishedAt: "2026-11-24",
