@@ -162,7 +162,7 @@ button{ font:inherit; cursor:pointer; }
 .hero__in{ position:relative; z-index:2; width:100%; max-width:var(--maxw); margin:0 auto; padding:140px var(--gut) 56px; }
 .hero__title{
   font-family:var(--serif); font-weight:400; color:var(--cream);
-  font-size: 50px; line-height:1.05; letter-spacing:-.01em;
+  font-size: 44px; line-height:1.05; letter-spacing:-.01em;
   margin:22px 0 0; max-width:16ch;
 }
 .hero__title em{ font-style:normal; color:var(--gold-lit); }
@@ -282,7 +282,7 @@ button{ font:inherit; cursor:pointer; }
 .proj::after{ content:''; position:absolute; inset:0; background:linear-gradient(180deg, transparent 40%, rgba(14,20,24,.92) 100%); }
 .proj:hover img{ transform:scale(1.06); }
 .proj__meta{ position:relative; z-index:2; padding:26px; color:var(--cream); }
-.proj__meta h3{ font-family:var(--serif); font-weight:500; font-size:clamp(21px,1.9vw,27px); margin:8px 0 4px; }
+.proj__meta h3{ font-family:var(--serif); font-weight:500; font-size: 23px; margin:8px 0 4px; }
 .proj__meta p{ margin:0; font-size:13px; color:var(--on-dark-50); }
 @media(min-width:720px){ .work{ grid-template-columns:1fr 1fr; } }
 @media(min-width:1120px){ .work{ grid-template-columns:repeat(3,1fr); } }
