@@ -1,3 +1,17 @@
+export interface BlogTable {
+  headers: string[];
+  rows: string[][];
+}
+
+export interface BlogSection {
+  heading?: string;
+  paragraphs?: string[];
+  orderedList?: string[];
+  bulletList?: string[];
+  afterParagraphs?: string[];
+  table?: BlogTable;
+}
+
 export interface BlogPost {
   slug: string;
   metaTitle: string;
@@ -7,17 +21,7 @@ export interface BlogPost {
   excerpt: string;
   image?: string;
   imageAlt?: string;
-  sections: {
-    heading?: string;
-    paragraphs?: string[];
-    orderedList?: string[];
-    bulletList?: string[];
-    afterParagraphs?: string[];
-    table?: {
-      headers: string[];
-      rows: string[][];
-    };
-  }[];
+  sections: BlogSection[];
 }
 
 export const blogPosts: BlogPost[] = [
@@ -251,6 +255,10 @@ export const blogPosts: BlogPost[] = [
     ],
   },
 ];
+
+export function getAllPosts(): BlogPost[] {
+  return blogPosts;
+}
 
 export function getPostBySlug(slug: string): BlogPost | undefined {
   return blogPosts.find((post) => post.slug === slug);
