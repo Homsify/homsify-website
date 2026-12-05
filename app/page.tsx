@@ -110,7 +110,7 @@ export default function Home() {
           <div className="sec__head">
             <div>
               <p className="eyebrow">Who we serve</p>
-              <h2 className="dsp" style={{ marginTop: 16 }}>Property Services for <br>Every Building Owner & Manager</br> </h2>
+              <h2 className="dsp" style={{ marginTop: 16 }}>Property Services for <br />Every Building Owner & Manager </h2>
             </div>
             <p className="lede">
               From residential renovations and property maintenance to commercial and public-sector projects, 
@@ -142,7 +142,7 @@ export default function Home() {
           <div className="sec__head">
             <div>
               <p className="eyebrow">Our Process</p>
-              <h2 className="dsp" style={{ marginTop: 16 }}>How Does Homsify Work?<br>Our 4-Step Contractor Process.</br> </h2>
+              <h2 className="dsp" style={{ marginTop: 16 }}>How Does Homsify Work?<br />Our 4-Step Contractor Process. </h2>
             </div>
             <p className="lede">
               From minor home repairs to large-scale commercial and municipal projects, every job follows a consistent process focused on clear communication, 
