@@ -197,6 +197,12 @@ button{ font:inherit; cursor:pointer; }
 .places{ background:var(--night-2); }
 .places__in{ max-width:var(--maxw); margin:0 auto; padding:clamp(38px,4.2vw,58px) var(--gut); display:grid; gap:28px; }
 .places__list{ display:flex; flex-wrap:wrap; gap:10px; }
+.places h2, .places h3, .places .eyebrow, .places p {
+  color: var(--cream);
+}
+.places a, .places button {
+  color: var(--cream);
+}
 .places__list a{
   border:1px solid var(--rule-dark); padding:12px 22px; font-size:14px; color:var(--cream);
   transition:background .25s var(--ease), border-color .25s var(--ease), color .25s var(--ease);
