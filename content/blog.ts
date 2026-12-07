@@ -30,7 +30,7 @@ export const blogPosts: BlogPost[] = [
     metaTitle: "How to Choose a Renovation Company in Ontario (2026)",
     metaDescription:
       "Hiring a renovation company in Ontario? Check licences, WSIB, contracts, deposits, permits and quotes. A 2026 checklist with red flags.",
-    image: "public/images/renovation company 2026.webp",
+    image: "/images/renovation-company-2026.webp",
     imageAlt: "Home renovation company in Ontario",
     title: "How to Choose the Best Renovation Company in Ontario in 2026",
     publishedAt: "2026-11-24",
