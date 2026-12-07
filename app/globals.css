@@ -343,7 +343,7 @@ button{ font:inherit; cursor:pointer; }
 }
 
 .post-header-bar__inner {
-  max-width: var(--maxw, 1240px);
+  max-width: var(--maxw, 1260px);
   margin: 0 auto;
   padding: 18px var(--gut, 24px);
   display: flex;
@@ -387,11 +387,11 @@ button{ font:inherit; cursor:pointer; }
 .post-page {
   background: var(--cream-2, #f7f4ee);
   color: var(--ink, #12181c);
-  padding: clamp(56px, 6vw, 96px) 0 clamp(80px, 8vw, 130px);
+  padding: 40px 40px 40px 40px;
 }
 
 .post-page__wrap {
-  max-width: 820px;
+  max-width: 1200px;
   margin: 0 auto;
   padding: 0 var(--gut, 24px);
 }
