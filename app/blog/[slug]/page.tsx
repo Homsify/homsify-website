@@ -76,16 +76,22 @@ export default async function BlogPostPage({ params }: Props) {
 
   return (
     <>
-      <Header showNav={false} />
+      <header className="post-header-bar">
+        <div className="post-header-bar__inner">
+          <Link href="/" className="post-brand">
+            homsify
+          </Link>
+
+          <nav className="post-nav" aria-label="Blog navigation">
+            <Link href="/">Home</Link>
+            <Link href="/blog">Blog</Link>
+          </nav>
+        </div>
+      </header>
+
       <main className="post-page">
         <div className="post-page__wrap">
           <article>
-            <nav>
-              <Link href="/blog" className="post-back">
-                ← Back to Blog
-              </Link>
-            </nav>
-
             <header className="post-header">
               <div className="post-meta">
                 <time dateTime={post.publishedAt}>{post.publishedAt}</time>
@@ -156,6 +162,7 @@ export default async function BlogPostPage({ params }: Props) {
           </article>
         </div>
       </main>
+
       <Footer />
     </>
   );
