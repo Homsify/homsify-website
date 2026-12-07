@@ -13,7 +13,7 @@ export const metadata: Metadata = {
   },
 };
 
-export default function BlogIndexPage() {
+export default function BlogPage() {
   return (
     <>
       <Header />
@@ -61,5 +61,4 @@ export default function BlogIndexPage() {
       <Footer />
     </>
   );
-}
 }
