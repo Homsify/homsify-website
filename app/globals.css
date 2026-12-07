@@ -188,7 +188,7 @@ button{ font:inherit; cursor:pointer; }
 }
 
 /* =========================================
-   Blog Index Page (Centered Header + Cards)
+   Blog Page (Centered Header + Cards)
    ========================================= */
 .blog-page {
   background: var(--cream-2);
@@ -332,6 +332,205 @@ button{ font:inherit; cursor:pointer; }
 .blog-card__link:hover {
   color: var(--gold);
   gap: 10px;
+}
+/* =========================================
+   Single Blog Page Scoped Header (Home + Blog)
+   ========================================= */
+.post-header-bar {
+  background: var(--night-2, #12181c);
+  border-bottom: 1px solid var(--rule-dark, rgba(245, 241, 234, 0.16));
+  color: var(--cream, #f5f1ea);
+}
+
+.post-header-bar__inner {
+  max-width: var(--maxw, 1240px);
+  margin: 0 auto;
+  padding: 18px var(--gut, 24px);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.post-brand {
+  font-family: var(--serif, Georgia, serif);
+  font-size: 22px;
+  font-weight: 500;
+  color: var(--cream, #f5f1ea);
+  text-decoration: none;
+  border: 1px solid var(--gold, #c69b53);
+  padding: 4px 12px;
+}
+
+.post-nav {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+
+.post-nav a {
+  color: var(--cream, #f5f1ea);
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 500;
+  letter-spacing: 0.04em;
+  transition: color 0.2s var(--ease, ease);
+}
+
+.post-nav a:hover {
+  color: var(--gold, #c69b53);
+}
+
+/* =========================================
+   Single Blog Post Page (Centered Article)
+   ========================================= */
+.post-page {
+  background: var(--cream-2, #f7f4ee);
+  color: var(--ink, #12181c);
+  padding: clamp(56px, 6vw, 96px) 0 clamp(80px, 8vw, 130px);
+}
+
+.post-page__wrap {
+  max-width: 820px;
+  margin: 0 auto;
+  padding: 0 var(--gut, 24px);
+}
+
+.post-header {
+  margin-bottom: 28px;
+  text-align: center;
+}
+
+.post-meta {
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--gold, #c69b53);
+  margin-bottom: 12px;
+}
+
+.post-title {
+  margin: 0 auto;
+  max-width: 24ch;
+  font-family: var(--serif, Georgia, serif);
+  font-weight: 500;
+  font-size: clamp(32px, 4.2vw, 48px);
+  line-height: 1.15;
+  color: var(--ink, #12181c);
+}
+
+.post-cover {
+  margin: 0 0 36px;
+  overflow: hidden;
+  border: 1px solid var(--rule, rgba(18, 24, 28, 0.14));
+  background: var(--night-2, #12181c);
+}
+
+.post-cover img {
+  width: 100%;
+  max-height: 480px;
+  object-fit: cover;
+  display: block;
+}
+
+.post-content {
+  font-family: var(--sans, sans-serif);
+  font-size: 17px;
+  line-height: 1.75;
+  color: var(--ink, #12181c);
+}
+
+.post-content section + section {
+  margin-top: 32px;
+}
+
+.post-content h2,
+.post-content h3 {
+  font-family: var(--serif, Georgia, serif);
+  font-weight: 500;
+  line-height: 1.25;
+  margin: 36px 0 14px;
+  color: var(--ink, #12181c);
+}
+
+.post-content h2 {
+  font-size: clamp(24px, 2.6vw, 32px);
+}
+
+.post-content h3 {
+  font-size: clamp(20px, 2vw, 24px);
+}
+
+.post-content p {
+  margin: 0 0 18px;
+}
+
+.post-content a {
+  color: var(--ink, #12181c);
+  font-weight: 500;
+  text-decoration: underline;
+  text-decoration-color: var(--gold, #c69b53);
+  text-underline-offset: 3px;
+  transition: color 0.2s var(--ease, ease);
+}
+
+.post-content a:hover {
+  color: var(--gold, #c69b53);
+}
+
+.post-content ul,
+.post-content ol {
+  margin: 0 0 20px;
+  padding-left: 24px;
+}
+
+.post-content li {
+  margin-bottom: 10px;
+  line-height: 1.65;
+}
+
+.post-content li::marker {
+  color: var(--gold, #c69b53);
+  font-weight: 600;
+}
+
+.post-content table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 24px 0 28px;
+  background: #ffffff;
+  border: 1px solid var(--rule, rgba(18, 24, 28, 0.14));
+  font-size: 15px;
+  line-height: 1.55;
+}
+
+.post-content th,
+.post-content td {
+  padding: 14px 16px;
+  text-align: left;
+  border-bottom: 1px solid var(--rule, rgba(18, 24, 28, 0.14));
+  vertical-align: top;
+}
+
+.post-content th {
+  background: var(--night-2, #12181c);
+  color: var(--cream, #f5f1ea);
+  font-weight: 600;
+  font-size: 14px;
+  letter-spacing: 0.03em;
+}
+
+.post-content tr:last-child td {
+  border-bottom: none;
+}
+
+@media (max-width: 640px) {
+  .post-content table {
+    display: block;
+    overflow-x: auto;
+    white-space: nowrap;
+  }
 }
 /* ---------- Section shell ---------- */
 .sec{ padding:clamp(70px,8.5vw,140px) 0; }
