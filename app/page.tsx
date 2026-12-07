@@ -204,18 +204,18 @@ export default function Home() {
         </div>
       </section>
 
-      <section id="faq" aria-labelledby="faqHead">
-        <div>
-          <h2 id="faqHead">Frequently Asked Questions</h2>
-        </div>
-        <div>
-           {faqs.map((item) => (
-             <details key={item.q}>
-               <summary>{item.q}</summary>
-               <p>{item.a}</p>
-             </details>
-           ))}
-        </div>
+      <section className="faq-sec" id="faq">
+        <div className="faq-wrap">
+          <h2 className="faq-heading">Frequently Asked Questions</h2>
+          <div className="faq-list">
+              {faqs.map((item, idx) => (
+               <details key={idx} className="faq-item">
+                  <summary>{item.q}</summary>
+                 <p className="faq-item__answer">{item.a}</p>
+              </details>
+              ))}
+          </div>
+         </div>
       </section>
 
       {/* ── WHERE WE WORK ────────────────────────────────────── */}
