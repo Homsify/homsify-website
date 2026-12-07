@@ -191,8 +191,8 @@ button{ font:inherit; cursor:pointer; }
    Blog Page (Centered Header + Cards)
    ========================================= */
 .blog-page {
-  background: var(--cream-2);
-  color: var(--ink);
+  background: var(--night-3);
+  color: var(--cream);
   padding: clamp(64px, 7vw, 112px) 0 clamp(80px, 8vw, 140px);
 }
 
