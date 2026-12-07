@@ -16,17 +16,19 @@ export const metadata: Metadata = {
 export default function BlogPage() {
   return (
     <>
-      <Header />
-      <main className="blog-page">
-        <div className="blog-page__wrap">
-          <header className="blog-header">
-            <h1>Blog</h1>
-            <p>
-              Guides, checklists, and renovation advice for Ontario property owners.
-            </p>
-          </header>
+      <header className="post-header-bar">
+        <div className="post-header-bar__inner">
+          <Link href="/" className="post-brand">
+            homsify
+          </Link>
 
-          <div className="blog-grid">
+          <nav className="post-nav" aria-label="Blog navigation">
+            <Link href="/">Home</Link>
+            <Link href="/blog">Blog</Link>
+          </nav>
+        </div>
+      </header>
+         <div className="blog-grid">
             {blogPosts.map((post) => (
               <article key={post.slug} className="blog-card">
                 {post.image && (
@@ -57,7 +59,6 @@ export default function BlogPage() {
             ))}
           </div>
         </div>
-      </main>
       <Footer />
     </>
   );
