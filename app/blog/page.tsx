@@ -19,6 +19,10 @@ export default function BlogPage() {
       <Header />
       <main className="blog-page">
         <div className="blog-page__wrap">
+          <header className="blog-header">
+            <h1>Blog</h1>
+          </header>
+
           <div className="blog-grid">
             {blogPosts.map((post) => (
               <article key={post.slug} className="blog-card">
