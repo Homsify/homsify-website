@@ -412,7 +412,7 @@ button{ font:inherit; cursor:pointer; }
 
 .post-title {
   margin: 0 auto;
-  max-width: 24ch;
+  max-width: 30ch;
   font-family: var(--serif, Georgia, serif);
   font-weight: 500;
   font-size: clamp(32px, 4.2vw, 48px);
