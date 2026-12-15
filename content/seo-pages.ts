@@ -39,7 +39,7 @@ export const pageSeoByPath: Record<string, PageSeo> = {
     description:
       "Homsify provides interior and exterior painting in Ontario, from wall painting to cabinet refinishing. Request a free painting estimate.",
   },
-  "/services/flooring": {
+  "/services/flooring-installation": {
     title: "Flooring Installation in Ontario | Homsify",
     description:
       "Homsify installs hardwood, vinyl, laminate, tile and carpet flooring in Ontario for homes and commercial properties. Request a free flooring quote.",
