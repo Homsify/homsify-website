@@ -260,7 +260,7 @@ export const blogPosts: BlogPost[] = [
     metaTitle: "Is It Better to Renovate in Winter or Summer in Ontario?",
     metaDescription:
       "Compare winter and summer renovations in Ontario. Discover the best season for home improvements, including roofing, kitchens, basements, costs and permits.",
-    image: "/images/",
+    image: "/images/winter-or-summer.webp",
     imageAlt: "Winter vs summer home renovations in Ontario featuring modern house in seasonal conditions",
     title: "Is It Better to Renovate in Winter or Summer in Ontario?",
     publishedAt: "2026-12-15",
