@@ -444,20 +444,24 @@ button{ font:inherit; cursor:pointer; }
 }
 
 .post-content h2,
-.post-content h3 {
+.post-content h3,
+.post-content h4{
   font-family: var(--serif, Georgia, serif);
-  font-weight: 700;
+  font-weight: bold;
   line-height: 1.25;
   margin: 36px 0 14px;
   color: var(--ink, #12181c);
 }
 
 .post-content h2 {
-  font-size: clamp(24px, 2.6vw, 32px);
+  font-size: 32px;
 }
 
 .post-content h3 {
-  font-size: clamp(20px, 2vw, 24px);
+  font-size: 28px;
+}
+.post-content h4 {
+  font-size: 20px;
 }
 
 .post-content p {
