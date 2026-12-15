@@ -301,7 +301,7 @@ export const blogPosts: BlogPost[] = [
 
   
   {
-    slug: "Renovate-in-winter-or-summer-in-ontario",
+    slug: "renovate-in-winter-or-summer-in-ontario",
     metaTitle: "Is It Better to Renovate in Winter or Summer in Ontario?",
     metaDescription:
       "Compare winter and summer renovations in Ontario. Discover the best season for home improvements, including roofing, kitchens, basements, costs and permits.",
