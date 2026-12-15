@@ -26,7 +26,7 @@ export interface BlogPost {
 }
 
 export const blogPosts: BlogPost[] = [
- {
+  {
     slug: "how-to-choose-renovation-company-ontario",
     metaTitle: "How to Choose a Renovation Company in Ontario (2026)",
     metaDescription:
@@ -298,8 +298,6 @@ export const blogPosts: BlogPost[] = [
       },
     ],
   },
-
-  
   {
     slug: "renovate-in-winter-or-summer-in-ontario",
     metaTitle: "Is It Better to Renovate in Winter or Summer in Ontario?",
@@ -401,7 +399,7 @@ export const blogPosts: BlogPost[] = [
       },
       {
         heading: "Key Takeaways: Comparing Winter and Summer Renovations",
-        headingLevel: "h2",
+        headingLevel: "h3",
         bulletList: [
           "Winter fits interior work; summer fits exterior work and additions.",
           "London has 164 frost-free days between April 30 and October 12.",
