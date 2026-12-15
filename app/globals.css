@@ -446,7 +446,7 @@ button{ font:inherit; cursor:pointer; }
 .post-content h2,
 .post-content h3 {
   font-family: var(--serif, Georgia, serif);
-  font-weight: 500;
+  font-weight: 700;
   line-height: 1.25;
   margin: 36px 0 14px;
   color: var(--ink, #12181c);
