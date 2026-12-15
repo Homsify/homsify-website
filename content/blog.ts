@@ -5,6 +5,7 @@ export interface BlogTable {
 
 export interface BlogSection {
   heading?: string;
+  headingLevel?: "h2" | "h3" | "h4";
   paragraphs?: string[];
   orderedList?: string[];
   bulletList?: string[];
@@ -25,7 +26,7 @@ export interface BlogPost {
 }
 
 export const blogPosts: BlogPost[] = [
-  {
+ {
     slug: "how-to-choose-renovation-company-ontario",
     metaTitle: "How to Choose a Renovation Company in Ontario (2026)",
     metaDescription:
@@ -44,6 +45,7 @@ export const blogPosts: BlogPost[] = [
       },
       {
         heading: "The short checklist",
+        headingLevel: "h3",
         orderedList: [
           "Get written estimates from at least three companies, after each has seen the property.",
           "Get at least three references, including some from jobs similar to yours.",
@@ -58,6 +60,7 @@ export const blogPosts: BlogPost[] = [
       },
       {
         heading: "What Ontario licenses and what it does not",
+        headingLevel: "h2",
         paragraphs: [
           "There is no provincial licence for general renovation contractors. The Home Construction Regulatory Authority licenses new home builders and sellers, not renovators. Individual trades are different:",
         ],
@@ -72,6 +75,7 @@ export const blogPosts: BlogPost[] = [
       },
       {
         heading: "Match the company to the size of the job",
+        headingLevel: "h2",
         paragraphs: [
           "The right choice depends on how many trades the project involves.",
         ],
@@ -102,6 +106,7 @@ export const blogPosts: BlogPost[] = [
       },
       {
         heading: "Check insurance and WSIB",
+        headingLevel: "h2",
         paragraphs: [
           "Workers and independent operators in construction must carry workplace safety and insurance coverage, with a few exceptions. A homeowner hiring a contractor does not need a clearance certificate, but asking for proof of coverage is the simplest way to see that the company is set up properly.",
           "Liability insurance protects your property if something goes wrong. Ask for a certificate that names the insurer and the coverage amount, and check that it is current. A company that hesitates over either document has told you something.",
@@ -109,6 +114,7 @@ export const blogPosts: BlogPost[] = [
       },
       {
         heading: "Get three estimates and compare them properly",
+        headingLevel: "h2",
         paragraphs: [
           "Ontario’s guidance is to get at least three written estimates and never accept one over the phone or without an inspection. A good estimate describes the work, itemizes products and services with prices, and lists everything you expect.",
           "Quotes only compare when they describe the same job. Line them up on these points before you look at the totals:",
@@ -139,6 +145,7 @@ export const blogPosts: BlogPost[] = [
       },
       {
         heading: "What the contract must say",
+        headingLevel: "h2",
         paragraphs: [
           "Any home renovation contract worth more than $50 must be in writing under Ontario law. It should include:",
         ],
@@ -159,6 +166,7 @@ export const blogPosts: BlogPost[] = [
       },
       {
         heading: "Deposits and payments",
+        headingLevel: "h2",
         paragraphs: [
           "Ontario recommends keeping the deposit to 10% or less and never paying the full amount before the work is finished. A legitimate company has the credit to buy its materials, so a request for a large deposit “for materials” is a known scam.",
           "Tie later payments to milestones, such as framing complete or cabinets installed, rather than to dates on a calendar. Avoid cash. If you do pay cash, get a detailed, signed receipt. If a company offers financing, arranging your own may be cheaper.",
@@ -166,12 +174,14 @@ export const blogPosts: BlogPost[] = [
       },
       {
         heading: "Permits",
+        headingLevel: "h2",
         paragraphs: [
           "Getting building permits is the owner’s responsibility. A renovation contractor can apply for you, but the contract should say so, and work should not begin until you have seen the permit. Structural changes, new bathrooms, basement suites and most additions need one. Your city or town hall will tell you what applies.",
         ],
       },
       {
         heading: "References and portfolio",
+        headingLevel: "h2",
         paragraphs: [
           "Ask for three references, then call them. Each should come from someone who dealt with the contractor directly. Ask for jobs similar to yours, some recent and some older, because problems in work like roofing or paving can take a year or more to show up.",
           "When you look at a renovation portfolio, ask which photos are jobs the company completed with its own crew. Ask what the original budget was and how many change orders the project had. Online reviews help, but read the detailed ones and the company’s replies to complaints.",
@@ -179,6 +189,7 @@ export const blogPosts: BlogPost[] = [
       },
       {
         heading: "Residential, commercial and public-sector work",
+        headingLevel: "h2",
         paragraphs: [
           "The consumer protections above, including the cooling-off period and the 10% cap on estimate overruns, are written for homeowners. Commercial and public clients rely on their own contract, so the paperwork matters more.",
           "If you manage a plaza, an office or a municipal building, ask a commercial renovation company about:",
@@ -192,6 +203,7 @@ export const blogPosts: BlogPost[] = [
       },
       {
         heading: "Questions to ask at the site visit",
+        headingLevel: "h3",
         bulletList: [
           "Who is my day-to-day contact, and who will be on site each day?",
           "Which work does your own crew do, and which trades do you bring in?",
@@ -208,6 +220,7 @@ export const blogPosts: BlogPost[] = [
       },
       {
         heading: "Red flags",
+        headingLevel: "h3",
         bulletList: [
           "A door-to-door offer with a price that expires today",
           "A free “inspection” followed by an urgent, expensive repair",
@@ -221,6 +234,7 @@ export const blogPosts: BlogPost[] = [
       },
       {
         heading: "How Homsify handles these checks",
+        headingLevel: "h2",
         paragraphs: [
           "Homsify is a full-service renovation company in Ontario serving residential, commercial and public-sector clients from London, with crews covering Windsor, Kitchener, Sarnia and Chatham-Kent. Here is how that lines up with the checklist above:",
         ],
@@ -237,16 +251,46 @@ export const blogPosts: BlogPost[] = [
       },
       {
         heading: "Frequently asked questions",
+        headingLevel: "h2",
+      },
+      {
+        heading: "Do renovation contractors need a licence in Ontario?",
+        headingLevel: "h4",
         paragraphs: [
-          "Do renovation contractors need a licence in Ontario? Not a general provincial one. Electrical, gas and plumbing work have their own licensing or certification, and some cities license renovation businesses.",
-          "How many quotes should I get? At least three written estimates, each based on an inspection of the property.",
-          "How much deposit is normal? Ontario recommends no more than 10%. Never pay the full amount before the work is finished.",
-          "Who is responsible for the building permit? The owner. The contractor can apply on your behalf if the contract says so. Do not let work start until you have seen the permit.",
-          "Can I cancel a renovation contract? If you signed it in your home, you have 10 calendar days to cancel for any reason without a fee. If work started during that period, you may owe reasonable compensation for work and materials provided.",
+          "Not a general provincial one. Electrical, gas and plumbing work have their own licensing or certification, and some cities license renovation businesses.",
+        ],
+      },
+      {
+        heading: "How many quotes should I get?",
+        headingLevel: "h4",
+        paragraphs: [
+          "At least three written estimates, each based on an inspection of the property.",
+        ],
+      },
+      {
+        heading: "How much deposit is normal?",
+        headingLevel: "h4",
+        paragraphs: [
+          "Ontario recommends no more than 10%. Never pay the full amount before the work is finished.",
+        ],
+      },
+      {
+        heading: "Who is responsible for the building permit?",
+        headingLevel: "h4",
+        paragraphs: [
+          "The owner. The contractor can apply on your behalf if the contract says so. Do not let work start until you have seen the permit.",
+        ],
+      },
+      {
+        heading: "Can I cancel a renovation contract?",
+        headingLevel: "h4",
+        paragraphs: [
+          "If you signed it in your home, you have 10 calendar days to cancel for any reason without a fee. If work started during that period, you may owe reasonable compensation for work and materials provided.",
         ],
       },
       {
         heading: "Get a written quote",
+        headingLevel: "h2",
         paragraphs: [
           "If you want a fixed-price quote from a renovation company in Ontario, [send Homsify the property details](https://homsify.ca/#quote) or call 226-386-4012.",
           "A project manager replies within one business day.",
@@ -254,13 +298,16 @@ export const blogPosts: BlogPost[] = [
       },
     ],
   },
+
+  
   {
     slug: "Renovate-in-winter-or-summer-in-ontario",
     metaTitle: "Is It Better to Renovate in Winter or Summer in Ontario?",
     metaDescription:
       "Compare winter and summer renovations in Ontario. Discover the best season for home improvements, including roofing, kitchens, basements, costs and permits.",
     image: "/images/winter-or-summer.webp",
-    imageAlt: "Winter vs summer home renovations in Ontario featuring modern house in seasonal conditions",
+    imageAlt:
+      "Winter vs summer home renovations in Ontario featuring modern house in seasonal conditions",
     title: "Is It Better to Renovate in Winter or Summer in Ontario?",
     publishedAt: "2026-12-15",
     excerpt:
@@ -273,6 +320,7 @@ export const blogPosts: BlogPost[] = [
       },
       {
         heading: "TL;DR",
+        headingLevel: "h3",
         bulletList: [
           "Is winter or summer better in Ontario? Winter suits interior projects; summer suits exterior work, roofing and additions.",
           "Why does timing matter in Ontario? London has just 164 frost-free days, so exterior work gets a short window.",
@@ -282,6 +330,7 @@ export const blogPosts: BlogPost[] = [
       },
       {
         heading: "Quick Answer",
+        headingLevel: "h3",
         paragraphs: [
           "Renovating in winter or summer in Ontario depends on the project. Winter suits interior work such as [basements](/services/basement-finishing), [kitchens](/services/kitchen-remodeling) and [bathrooms](/services/bathroom-renovations), because indoor jobs ignore weather. Summer suits roofing, additions and concrete, because London has only 164 frost-free days between April 30 and October 12. Ontario's Building Code allows municipalities 10 business days to review house permits in any month.",
         ],
@@ -318,6 +367,7 @@ export const blogPosts: BlogPost[] = [
       },
       {
         heading: "How Do Winter and Summer Renovations Compare in Ontario?",
+        headingLevel: "h2",
         paragraphs: [
           "Winter is better for interior projects and summer is better for exterior projects in Ontario. Three measurable limits drive that split: frost, daylight and building-code temperature rules.",
           "London records minimum temperatures at or below 0°C on 142 days a year, and its January lows average -9°C. Kitchener averages -10°C in January and Windsor -7°C. Frozen ground and cold materials limit exterior crews across southwestern Ontario.",
@@ -328,7 +378,11 @@ export const blogPosts: BlogPost[] = [
           headers: ["Season", "Best fit", "Ontario reason"],
           rows: [
             ["Winter", "Interior projects", "London January highs average -2°C"],
-            ["Spring", "Exterior preparation", "London's average last frost is April 30"],
+            [
+              "Spring",
+              "Exterior preparation",
+              "London's average last frost is April 30",
+            ],
             [
               "Summer",
               "Roofing, additions, decks",
@@ -347,6 +401,7 @@ export const blogPosts: BlogPost[] = [
       },
       {
         heading: "Key Takeaways: Comparing Winter and Summer Renovations",
+        headingLevel: "h2",
         bulletList: [
           "Winter fits interior work; summer fits exterior work and additions.",
           "London has 164 frost-free days between April 30 and October 12.",
@@ -355,7 +410,9 @@ export const blogPosts: BlogPost[] = [
         ],
       },
       {
-        heading: "Which Renovation Projects Suit Winter and Which Suit Summer in Ontario?",
+        heading:
+          "Which Renovation Projects Suit Winter and Which Suit Summer in Ontario?",
+        headingLevel: "h2",
         paragraphs: [
           "Basements, kitchens and bathrooms suit winter, while roofing, siding, decks and additions suit summer. Each material has a temperature range where it performs as designed.",
           "Asphalt shingles rely on a heat-activated sealant strip. Owens Corning notes that shingles installed at 4°C or below may not seal until warmer weather. IKO adds that shingles become brittle in cold conditions.",
@@ -373,6 +430,7 @@ export const blogPosts: BlogPost[] = [
       },
       {
         heading: "Key Takeaways: Project Suitability by Season",
+        headingLevel: "h3",
         bulletList: [
           "Basements, kitchens and bathrooms fit winter; roofing, siding and decks fit summer.",
           "Shingles installed at 4°C or below may not seal until warmer weather.",
@@ -382,7 +440,9 @@ export const blogPosts: BlogPost[] = [
         ],
       },
       {
-        heading: "What Are the Cost and Schedule Risks of Winter and Summer Renovations in Ontario?",
+        heading:
+          "What Are the Cost and Schedule Risks of Winter and Summer Renovations in Ontario?",
+        headingLevel: "h2",
         paragraphs: [
           "Published Ontario-wide data on seasonal renovation pricing is scarce, so winter savings are possible but not guaranteed. Several GTA contractors describe winter as their slower season, which may give homeowners more scheduling flexibility.",
           "The Building Code caps permit review time, and the cap does not change with the season. That cap is 10 business days for a house application. Toronto notes that incomplete applications have no review time frame.",
@@ -430,6 +490,7 @@ export const blogPosts: BlogPost[] = [
       },
       {
         heading: "Key Takeaways: Cost and Schedule Risks",
+        headingLevel: "h3",
         bulletList: [
           "Seasonal price savings are plausible but unverified, so compare itemized written quotes.",
           "House permit review is capped at 10 business days in every month.",
@@ -440,6 +501,7 @@ export const blogPosts: BlogPost[] = [
       },
       {
         heading: "What Is the Right Renovation Schedule for Ontario?",
+        headingLevel: "h2",
         paragraphs: [
           "Plan exterior work from late April to mid-October, and use November to March for interior projects. London, Windsor and Kitchener all average January highs between -3°C and 0°C, though frost dates vary by city. Three Ontario conditions justify that calendar.",
         ],
@@ -458,6 +520,7 @@ export const blogPosts: BlogPost[] = [
       },
       {
         heading: "Ask before signing",
+        headingLevel: "h3",
         bulletList: [
           "How will cold-weather concrete or shingle work be handled?",
           "Is the quote itemized, written and fixed-price?",
@@ -469,6 +532,7 @@ export const blogPosts: BlogPost[] = [
       },
       {
         heading: "Full Article Key Takeaways",
+        headingLevel: "h3",
         bulletList: [
           "Winter suits interior projects; summer suits exterior work, roofing and additions.",
           "London has 164 frost-free days between April 30 and October 12.",
@@ -481,26 +545,67 @@ export const blogPosts: BlogPost[] = [
       },
       {
         heading: "Frequently Asked Questions",
+        headingLevel: "h2",
+      },
+      {
+        heading: "Q: Is it cheaper to renovate in winter in Ontario?",
+        headingLevel: "h4",
         paragraphs: [
-          "Q: Is it cheaper to renovate in winter in Ontario?",   
           "A: Winter may cost less because several Ontario contractors describe it as their slower season. Published Ontario-wide price comparisons are scarce, so savings are not guaranteed. Compare at least 3 itemized written quotes and ask which labour and material lines change by season.",
-          "Q: Are building permits faster in winter in Ontario?",
+        ],
+      },
+      {
+        heading: "Q: Are building permits faster in winter in Ontario?",
+        headingLevel: "h4",
+        paragraphs: [
           "A: The Building Code caps house permit review at 10 business days, and the cap applies every month. Individual municipalities may process applications faster, but the law does not promise a winter advantage. Incomplete applications have no review time frame in Toronto, so a complete submission matters more than the season.",
-          "Q: Can you renovate a kitchen or bathroom in an Ontario winter?",
+        ],
+      },
+      {
+        heading: "Q: Can you renovate a kitchen or bathroom in an Ontario winter?",
+        headingLevel: "h4",
+        paragraphs: [
           "A: Yes. Kitchens and bathrooms are interior projects, so London's 164 frost-free days do not limit them. Winter snow may still affect delivery dates, so confirm material arrival before demolition starts. Interior crews also avoid the summer peak that Ontario contractors describe.",
-          "Q: Can you replace a roof in winter in Ontario?",
+        ],
+      },
+      {
+        heading: "Q: Can you replace a roof in winter in Ontario?",
+        headingLevel: "h4",
+        paragraphs: [
           "A: It is possible with extra steps. Owens Corning notes that shingles installed at 4°C or below may not seal until warmer weather. IKO adds that shingles become brittle in the cold and recommends hand sealing with an approved asphaltic cement. Non-urgent roof replacement usually suits warmer months better.",
-          "Q: Can concrete be poured in an Ontario winter?",
+        ],
+      },
+      {
+        heading: "Q: Can concrete be poured in an Ontario winter?",
+        headingLevel: "h4",
+        paragraphs: [
           "A: Yes, with precautions. Ontario's Building Code applies cold-weather rules at 5°C or lower, and concrete must be protected until it cures. Footings and exterior slabs usually suit frost-free months better, because inspectors expect footings on unfrozen ground.",
-          "Q: How much more daylight do Ontario crews get in summer?",
+        ],
+      },
+      {
+        heading: "Q: How much more daylight do Ontario crews get in summer?",
+        headingLevel: "h4",
+        paragraphs: [
           "A: London receives 6 hours 21 minutes more daylight on its longest day than on its shortest. That extra light lets exterior crews work more hours per day, which may shorten outdoor jobs. Interior work depends less on daylight because interior crews rely on lighting and heating.",
+        ],
+      },
+      {
+        heading:
           "Q: Does Homsify offer free estimates for seasonal renovation projects in Ontario?",
+        headingLevel: "h4",
+        paragraphs: [
           "A: Yes. Homsify provides free on-site estimates with no obligation and returns an itemized, fixed-price written quote with a start date. A project manager replies to every request within one business day. Call 226-386-4012 or request a quote at [homsify.ca](https://homsify.ca/).",
+        ],
+      },
+      {
+        heading:
           "Q: Which Ontario cities does Homsify serve and what services does it cover?",
+        headingLevel: "h4",
+        paragraphs: [
           "A: Homsify serves homeowners, landlords, businesses and public-sector clients across Ontario, including London, Windsor and Kitchener (see where we work). Its 23 services run from kitchen and basement renovations to flooring, windows, roofing and snow removal. Every job runs under one project manager and one fixed-price written quote.",
         ],
         afterParagraphs: [
-           "Plan your Ontario renovation around the seasons. Book a free on-site estimate anywhere in Ontario: call 226-386-4012. Get an itemized, fixed-price written quote at [homsify.ca](https://homsify.ca/).",
+          "Plan your Ontario renovation around the seasons. Book a free on-site estimate anywhere in Ontario: call 226-386-4012. Get an itemized, fixed-price written quote at [homsify.ca](https://homsify.ca/).",
         ],
       },
     ],
