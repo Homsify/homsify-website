@@ -359,7 +359,7 @@ export const blogPosts: BlogPost[] = [
         paragraphs: [
           "Basements, kitchens and bathrooms suit winter, while roofing, siding, decks and additions suit summer. Each material has a temperature range where it performs as designed.",
           "Asphalt shingles rely on a heat-activated sealant strip. Owens Corning notes that shingles installed at 4°C or below may not seal until warmer weather. IKO adds that shingles become brittle in cold conditions.",
-          "Wood flooring moves with indoor humidity. Kentwood Floors specifies 15 to 26°C and 30 to 50 percent relative humidity before, during and after installation. Heated winter air is dry, so boards contract and seasonal gaps may open. If you are planning new floors, our [flooring installation](/services/flooring) team can help you time the work around humidity.",
+          "Wood flooring moves with indoor humidity. Kentwood Floors specifies 15 to 26°C and 30 to 50 percent relative humidity before, during and after installation. Heated winter air is dry, so boards contract and seasonal gaps may open. If you are planning new floors, our [flooring installation](https://homsify.ca/services/flooring-installation/) team can help you time the work around humidity.",
         ],
         bulletList: [
           "Missing or curling shingles in October: repair before the average first frost on October 12.",
