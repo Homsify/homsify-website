@@ -283,7 +283,7 @@ export const blogPosts: BlogPost[] = [
       {
         heading: "Quick Answer",
         paragraphs: [
-          "Renovating in winter or summer in Ontario depends on the project. Winter suits interior work such as basements, kitchens and bathrooms, because indoor jobs ignore weather. Summer suits roofing, additions and concrete, because London has only 164 frost-free days between April 30 and October 12. Ontario's Building Code allows municipalities 10 business days to review house permits in any month.",
+          "Renovating in winter or summer in Ontario depends on the project. Winter suits interior work such as [basements](/services/basement-finishing), [kitchens](/services/kitchen-remodeling) and [bathrooms](/services/bathroom-renovations), because indoor jobs ignore weather. Summer suits roofing, additions and concrete, because London has only 164 frost-free days between April 30 and October 12. Ontario's Building Code allows municipalities 10 business days to review house permits in any month.",
         ],
         table: {
           headers: ["Project type", "Best Ontario timing", "Main reason"],
@@ -359,7 +359,7 @@ export const blogPosts: BlogPost[] = [
         paragraphs: [
           "Basements, kitchens and bathrooms suit winter, while roofing, siding, decks and additions suit summer. Each material has a temperature range where it performs as designed.",
           "Asphalt shingles rely on a heat-activated sealant strip. Owens Corning notes that shingles installed at 4°C or below may not seal until warmer weather. IKO adds that shingles become brittle in cold conditions.",
-          "Wood flooring moves with indoor humidity. Kentwood Floors specifies 15 to 26°C and 30 to 50 percent relative humidity before, during and after installation. Heated winter air is dry, so boards contract and seasonal gaps may open. If you are planning new floors, our flooring installation team can help you time the work around humidity.",
+          "Wood flooring moves with indoor humidity. Kentwood Floors specifies 15 to 26°C and 30 to 50 percent relative humidity before, during and after installation. Heated winter air is dry, so boards contract and seasonal gaps may open. If you are planning new floors, our [flooring installation](/services/flooring) team can help you time the work around humidity.",
         ],
         bulletList: [
           "Missing or curling shingles in October: repair before the average first frost on October 12.",
@@ -367,7 +367,7 @@ export const blogPosts: BlogPost[] = [
           "Cracked concrete steps in March: wait for the April 30 average last frost.",
         ],
         afterParagraphs: [
-          "Drafts are easiest to locate in January, when London's average low is -9°C. Cold air enters through failed seals and worn weatherstripping, so the leak is largest on the coldest days. Window and door installation with weather sealing is one of the 23 services Homsify delivers under one project manager.",
+          "Drafts are easiest to locate in January, when London's average low is -9°C. Cold air enters through failed seals and worn weatherstripping, so the leak is largest on the coldest days. [Window and door installation](/services/windows-doors/) with weather sealing is one of the 23 services [Homsify](https://homsify.ca/) delivers under one project manager.",
           "Read indoor humidity with a basic hygrometer for one week before ordering wood flooring. Readings below 30 percent suggest a winter installation may open gaps.",
         ],
       },
@@ -424,7 +424,7 @@ export const blogPosts: BlogPost[] = [
           ],
         },
         afterParagraphs: [
-          "Multi-trade projects lose the most time when one trade slips. A cold-weather hold on roofing or a slow drying stage can push the painter, flooring crew and electrician behind it. One shared schedule with real dates keeps those handoffs visible. Homsify runs home renovations with one project manager, one fixed-price written quote and a 2-year written workmanship warranty.",
+          "Multi-trade projects lose the most time when one trade slips. A cold-weather hold on roofing or a slow drying stage can push the [painter](/services/painting/), flooring crew and [electrician](https://homsify.ca/services/electrical/) behind it. One shared schedule with real dates keeps those handoffs visible. Homsify runs [home renovations](https://homsify.ca/services/home-renovations/) with one project manager, one fixed-price written quote and a 2-year written workmanship warranty.",
           "Ask the building department whether your application is complete before booking crews. In Norfolk County, the Code's time periods stop once review comments are issued.",
         ],
       },
@@ -464,7 +464,7 @@ export const blogPosts: BlogPost[] = [
           "Who coordinates the trades, and what does the warranty cover?",
         ],
         afterParagraphs: [
-          "Homsify provides free on-site estimates and returns an itemized, fixed-price written quote with a start date. A project manager replies within one business day. Get a quote or call 226-386-4012 to plan a seasonal start anywhere in Ontario, including London, Windsor and Kitchener.",
+          "Homsify provides free on-site estimates and returns an itemized, fixed-price written quote with a start date. A project manager replies within one business day. [Get a quote](https://homsify.ca/#quote) or call 226-386-4012 to plan a seasonal start anywhere in Ontario, including London, Windsor and Kitchener.",
         ],
       },
       {
@@ -492,7 +492,7 @@ export const blogPosts: BlogPost[] = [
           "Q: Which Ontario cities does Homsify serve and what services does it cover? A: Homsify serves homeowners, landlords, businesses and public-sector clients across Ontario, including London, Windsor and Kitchener (see where we work). Its 23 services run from kitchen and basement renovations to flooring, windows, roofing and snow removal. Every job runs under one project manager and one fixed-price written quote.",
         ],
         afterParagraphs: [
-          "Plan your Ontario renovation around the seasons. Book a free on-site estimate anywhere in Ontario: call 226-386-4012. Get an itemized, fixed-price written quote at homsify.ca.",
+          "Plan your Ontario renovation around the seasons. Book a free on-site estimate anywhere in Ontario: call 226-386-4012. Get an itemized, fixed-price written quote at [homsify.ca](https://homsify.ca/).",
         ],
       },
     ],
