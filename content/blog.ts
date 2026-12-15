@@ -254,7 +254,251 @@ export const blogPosts: BlogPost[] = [
       },
     ],
   },
-];
+  
+  {
+    slug: "Renovate-in-winter-or-summer-in-ontario",
+    metaTitle: "Is It Better to Renovate in Winter or Summer in Ontario?",
+    metaDescription:
+      "Compare winter and summer renovations in Ontario. Discover the best season for home improvements, including roofing, kitchens, basements, costs and permits.",
+    image: "/images/",
+    imageAlt: "Winter vs summer home renovations in Ontario featuring modern house in seasonal conditions",
+    title: "Is It Better to Renovate in Winter or Summer in Ontario?",
+    publishedAt: "2026-12-15",
+    excerpt:
+      "Interiors suit winter and exteriors suit summer, but Ontario's climate narrows the exterior window sharply. London averages only 164 frost-free days, from April 30 to October 12, which limits exterior work.",
+    [
+  {
+    paragraphs: [
+      "Interiors suit winter and exteriors suit summer, but Ontario's climate narrows the exterior window sharply.",
+    ],
+  },
+  {
+    heading: "TL;DR",
+    bulletList: [
+      "Is winter or summer better in Ontario? Winter suits interior projects; summer suits exterior work, roofing and additions.",
+      "Why does timing matter in Ontario? London has just 164 frost-free days, so exterior work gets a short window.",
+      "Are winter permits faster? The Building Code gives municipalities the same 10 business days for house permits all year.",
+      "What if roofing happens in the cold? Shingles installed at 4°C or below may not seal until warmer weather.",
+    ],
+  },
+  {
+    heading: "Quick Answer",
+    paragraphs: [
+      "Renovating in winter or summer in Ontario depends on the project. Winter suits interior work such as basements, kitchens and bathrooms, because indoor jobs ignore weather. Summer suits roofing, additions and concrete, because London has only 164 frost-free days between April 30 and October 12. Ontario's Building Code allows municipalities 10 business days to review house permits in any month.",
+    ],
+    table: {
+      headers: ["Project type", "Best Ontario timing", "Main reason"],
+      rows: [
+        [
+          "Basement, kitchen, bathroom",
+          "Winter or any month",
+          "Work stays inside the heated envelope",
+        ],
+        [
+          "Roofing and siding",
+          "Late spring to early fall",
+          "Shingle sealant needs warmth (4°C or above)",
+        ],
+        [
+          "Concrete, footings, decks",
+          "Frost-free months",
+          "Cold-weather rules apply at 5°C or lower",
+        ],
+        [
+          "Hardwood flooring",
+          "When indoor air is 15 to 26°C",
+          "Boards move with 30 to 50 percent humidity",
+        ],
+        [
+          "Home additions",
+          "Summer",
+          "Exterior shell plus 15 hours 25 minutes of daylight",
+        ],
+      ],
+    },
+  },
+  {
+    heading: "How Do Winter and Summer Renovations Compare in Ontario?",
+    paragraphs: [
+      "Winter is better for interior projects and summer is better for exterior projects in Ontario. Three measurable limits drive that split: frost, daylight and building-code temperature rules.",
+      "London records minimum temperatures at or below 0°C on 142 days a year, and its January lows average -9°C. Kitchener averages -10°C in January and Windsor -7°C. Frozen ground and cold materials limit exterior crews across southwestern Ontario.",
+      "London daylight lasts 9 hours 3 minutes on its shortest day and 15 hours 25 minutes on its longest. That 6 hour 21 minute gap gives summer crews far more working light, which may shorten outdoor jobs.",
+      "Ontario's Building Code also changes the work itself. Cold-weather concrete rules apply at 5°C or lower, and crews must protect concrete from freezing while it cures.",
+    ],
+    table: {
+      headers: ["Season", "Best fit", "Ontario reason"],
+      rows: [
+        ["Winter", "Interior projects", "London January highs average -2°C"],
+        ["Spring", "Exterior preparation", "London's average last frost is April 30"],
+        [
+          "Summer",
+          "Roofing, additions, decks",
+          "Daylight reaches 15 hours 25 minutes",
+        ],
+        [
+          "Fall",
+          "Roofing, windows, wrap-ups",
+          "London's average first frost is October 12",
+        ],
+      ],
+    },
+    afterParagraphs: [
+      "As a working rule, exterior concrete, shingle and sealant jobs fit best between April 30 and October 12. Anything inside the heated envelope can start in any month.",
+    ],
+  },
+  {
+    heading: "Key Takeaways: Comparing Winter and Summer Renovations",
+    bulletList: [
+      "Winter fits interior work; summer fits exterior work and additions.",
+      "London has 164 frost-free days between April 30 and October 12.",
+      "Daylight runs 9 hours 3 minutes in winter versus 15 hours 25 minutes in summer.",
+      "Ontario's Building Code treats 5°C or lower as cold weather for concrete.",
+    ],
+  },
+  {
+    heading: "Which Renovation Projects Suit Winter and Which Suit Summer in Ontario?",
+    paragraphs: [
+      "Basements, kitchens and bathrooms suit winter, while roofing, siding, decks and additions suit summer. Each material has a temperature range where it performs as designed.",
+      "Asphalt shingles rely on a heat-activated sealant strip. Owens Corning notes that shingles installed at 4°C or below may not seal until warmer weather. IKO adds that shingles become brittle in cold conditions.",
+      "Wood flooring moves with indoor humidity. Kentwood Floors specifies 15 to 26°C and 30 to 50 percent relative humidity before, during and after installation. Heated winter air is dry, so boards contract and seasonal gaps may open. If you are planning new floors, our flooring installation team can help you time the work around humidity.",
+    ],
+    bulletList: [
+      "Missing or curling shingles in October: repair before the average first frost on October 12.",
+      "Floor gaps in February: measure humidity first, because 30 to 50 percent is the target range.",
+      "Cracked concrete steps in March: wait for the April 30 average last frost.",
+    ],
+    afterParagraphs: [
+      "Drafts are easiest to locate in January, when London's average low is -9°C. Cold air enters through failed seals and worn weatherstripping, so the leak is largest on the coldest days. Window and door installation with weather sealing is one of the 23 services Homsify delivers under one project manager.",
+      "Read indoor humidity with a basic hygrometer for one week before ordering wood flooring. Readings below 30 percent suggest a winter installation may open gaps.",
+    ],
+  },
+  {
+    heading: "Key Takeaways: Project Suitability by Season",
+    bulletList: [
+      "Basements, kitchens and bathrooms fit winter; roofing, siding and decks fit summer.",
+      "Shingles installed at 4°C or below may not seal until warmer weather.",
+      "Wood flooring needs 15 to 26°C and 30 to 50 percent relative humidity.",
+      "Drafts show up most in January, when London's average low is -9°C.",
+      "Those temperature limits also shape price and risk, which is where most homeowners hesitate.",
+    ],
+  },
+  {
+    heading: "What Are the Cost and Schedule Risks of Winter and Summer Renovations in Ontario?",
+    paragraphs: [
+      "Published Ontario-wide data on seasonal renovation pricing is scarce, so winter savings are possible but not guaranteed. Several GTA contractors describe winter as their slower season, which may give homeowners more scheduling flexibility.",
+      "The Building Code caps permit review time, and the cap does not change with the season. That cap is 10 business days for a house application. Toronto notes that incomplete applications have no review time frame.",
+    ],
+    table: {
+      headers: ["Factor", "Winter", "Summer"],
+      rows: [
+        [
+          "Daylight in London",
+          "9 hours 3 minutes on the shortest day",
+          "15 hours 25 minutes on the longest day",
+        ],
+        ["House permit review cap", "10 business days", "10 business days"],
+        [
+          "Exterior concrete",
+          "Cold-weather protection at 5°C or lower",
+          "Fewer cold-weather steps",
+        ],
+        [
+          "Asphalt shingles",
+          "May not seal at 4°C or below",
+          "Sealant activates with warmth",
+        ],
+        [
+          "Wood flooring",
+          "Dry air may open gaps",
+          "High humidity may cup boards",
+        ],
+        [
+          "Contractor availability",
+          "Often more flexible",
+          "Peak demand, book early",
+        ],
+        [
+          "Price",
+          "Possibly lower, unverified",
+          "Possibly higher, unverified",
+        ],
+      ],
+    },
+    afterParagraphs: [
+      "Multi-trade projects lose the most time when one trade slips. A cold-weather hold on roofing or a slow drying stage can push the painter, flooring crew and electrician behind it. One shared schedule with real dates keeps those handoffs visible. Homsify runs home renovations with one project manager, one fixed-price written quote and a 2-year written workmanship warranty.",
+      "Ask the building department whether your application is complete before booking crews. In Norfolk County, the Code's time periods stop once review comments are issued.",
+    ],
+  },
+  {
+    heading: "Key Takeaways: Cost and Schedule Risks",
+    bulletList: [
+      "Seasonal price savings are plausible but unverified, so compare itemized written quotes.",
+      "House permit review is capped at 10 business days in every month.",
+      "Incomplete permit applications have no review time frame in Toronto.",
+      "Summer humidity may cup wood floors; winter dryness may open gaps.",
+      "With cost and risk mapped, the last step is building a calendar.",
+    ],
+  },
+  {
+    heading: "What Is the Right Renovation Schedule for Ontario?",
+    paragraphs: [
+      "Plan exterior work from late April to mid-October, and use November to March for interior projects. London, Windsor and Kitchener all average January highs between -3°C and 0°C, though frost dates vary by city. Three Ontario conditions justify that calendar.",
+    ],
+    bulletList: [
+      "Frost-free days: London has 164, from April 30 to October 12.",
+      "Daylight: crews get 9 hours 3 minutes on the shortest day and 15 hours 25 minutes on the longest.",
+      "Frost depth: foundations reach 1.2 m in clay or undefined soils, on unfrozen ground.",
+      "Interior winter job: submit a complete permit application in autumn so the 10 business day review starts early.",
+      "Flooring: hold 15 to 26°C and 30 to 50 percent humidity, and acclimate boards for 3 days minimum.",
+      "Exterior summer job: book 3 to 6 months ahead, as Toronto contractor Kar Reno advises for peak season.",
+      "Concrete and footings: schedule between April 30 and October 12, when ground is thawed and cold-weather rules rarely apply.",
+    ],
+    afterParagraphs: [
+      "Homsify's completed projects include a London century home, a Kitchener kitchen remodel and a 12-unit Windsor turnover.",
+    ],
+  },
+  {
+    heading: "Ask before signing",
+    bulletList: [
+      "How will cold-weather concrete or shingle work be handled?",
+      "Is the quote itemized, written and fixed-price?",
+      "Who coordinates the trades, and what does the warranty cover?",
+    ],
+    afterParagraphs: [
+      "Homsify provides free on-site estimates and returns an itemized, fixed-price written quote with a start date. A project manager replies within one business day. Get a quote or call 226-386-4012 to plan a seasonal start anywhere in Ontario, including London, Windsor and Kitchener.",
+    ],
+  },
+  {
+    heading: "Full Article Key Takeaways",
+    bulletList: [
+      "Winter suits interior projects; summer suits exterior work, roofing and additions.",
+      "London has 164 frost-free days between April 30 and October 12.",
+      "House permit decisions carry a 10 business day limit every month.",
+      "Shingles installed at 4°C or below may not seal until warmer weather.",
+      "Wood flooring needs 15 to 26°C and 30 to 50 percent humidity.",
+      "London daylight is 9 hours 3 minutes on its shortest day versus 15 hours 25 minutes on its longest.",
+      "Seasonal price savings are possible but unverified, so compare written quotes.",
+    ],
+  },
+  {
+    heading: "Frequently Asked Questions",
+    bulletList: [
+      "Q: Is it cheaper to renovate in winter in Ontario? A: Winter may cost less because several Ontario contractors describe it as their slower season. Published Ontario-wide price comparisons are scarce, so savings are not guaranteed. Compare at least 3 itemized written quotes and ask which labour and material lines change by season.",
+      "Q: Are building permits faster in winter in Ontario? A: The Building Code caps house permit review at 10 business days, and the cap applies every month. Individual municipalities may process applications faster, but the law does not promise a winter advantage. Incomplete applications have no review time frame in Toronto, so a complete submission matters more than the season.",
+      "Q: Can you renovate a kitchen or bathroom in an Ontario winter? A: Yes. Kitchens and bathrooms are interior projects, so London's 164 frost-free days do not limit them. Winter snow may still affect delivery dates, so confirm material arrival before demolition starts. Interior crews also avoid the summer peak that Ontario contractors describe.",
+      "Q: Can you replace a roof in winter in Ontario? A: It is possible with extra steps. Owens Corning notes that shingles installed at 4°C or below may not seal until warmer weather. IKO adds that shingles become brittle in the cold and recommends hand sealing with an approved asphaltic cement. Non-urgent roof replacement usually suits warmer months better.",
+      "Q: Can concrete be poured in an Ontario winter? A: Yes, with precautions. Ontario's Building Code applies cold-weather rules at 5°C or lower, and concrete must be protected until it cures. Footings and exterior slabs usually suit frost-free months better, because inspectors expect footings on unfrozen ground.",
+      "Q: How much more daylight do Ontario crews get in summer? A: London receives 6 hours 21 minutes more daylight on its longest day than on its shortest. That extra light lets exterior crews work more hours per day, which may shorten outdoor jobs. Interior work depends less on daylight because interior crews rely on lighting and heating.",
+      "Q: Does Homsify offer free estimates for seasonal renovation projects in Ontario? A: Yes. Homsify provides free on-site estimates with no obligation and returns an itemized, fixed-price written quote with a start date. A project manager replies to every request within one business day. Call 226-386-4012 or request a quote at homsify.ca.",
+      "Q: Which Ontario cities does Homsify serve and what services does it cover? A: Homsify serves homeowners, landlords, businesses and public-sector clients across Ontario, including London, Windsor and Kitchener (see where we work). Its 23 services run from kitchen and basement renovations to flooring, windows, roofing and snow removal. Every job runs under one project manager and one fixed-price written quote.",
+    ],
+    afterParagraphs: [
+      "Plan your Ontario renovation around the seasons. Book a free on-site estimate anywhere in Ontario: call 226-386-4012. Get an itemized, fixed-price written quote at homsify.ca.",
+    ],
+  },
+]
+},
+;
 
 export function getAllPosts(): BlogPost[] {
   return blogPosts;
