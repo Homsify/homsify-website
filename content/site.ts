@@ -90,7 +90,7 @@ export const serviceGroups: { id: string; title: string; note: string; services:
     note: "The work people live with every day",
     services: [
       { code: "HM-07", slug: "painting", name: "Interior & Exterior Painting Services", short: "Spray and brush painting, colour consultation and cabinet refinishing for homes and commercial spaces.", season: "all" },
-      { code: "HM-08", slug: "Flooring installation", name: "Flooring Installation", short: "Hardwood, engineered, luxury vinyl, tile, laminate and carpet installed by professional flooring crew.", season: "all" },
+      { code: "HM-08", slug: "flooring-installation", name: "Flooring Installation", short: "Hardwood, engineered, luxury vinyl, tile, laminate and carpet installed by professional flooring crew.", season: "all" },
       { code: "HM-09", slug: "bathtub-reglazing", name: "Bathtub Reglazing & Tile Refinishing", short: "Refinish tubs, tile and sinks in one day for a fraction of the cost of replacement.", season: "all" },
       { code: "HM-10", slug: "windows-doors", name: "Window & Door Installation and Repair", short: "Supply and installation, weather sealing, hardware and glass repair to cut drafts and energy bills", season: "all" },
       { code: "HM-11", slug: "electrical", name: "Electrical Services & EV Charger Installation", short: "Light fixtures, panel upgrades, EV chargers and code-compliance corrections by qualified electricians..", season: "all" },
