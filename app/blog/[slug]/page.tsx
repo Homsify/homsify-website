@@ -108,7 +108,10 @@ export default async function BlogPostPage({ params }: Props) {
             <div className="post-content">
               {post.sections.map((section, index) => (
                 <section key={index}>
-                  {section.heading && <h2>{section.heading}</h2>}
+                  {section.heading && (() => {
+                  const Tag = section.headingLevel ?? "h2"; 
+                  return <Tag>{section.heading}</Tag>;
+                })()}
 
                   {section.paragraphs?.map((paragraph, pIdx) => (
                     <p key={`p-${pIdx}`}>{renderTextWithLinks(paragraph)}</p>
