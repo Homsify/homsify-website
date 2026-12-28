@@ -298,6 +298,7 @@ export const blogPosts: BlogPost[] = [
       },
     ],
   },
+  
   {
     slug: "renovate-in-winter-or-summer-in-ontario",
     metaTitle: "Is It Better to Renovate in Winter or Summer in Ontario?",
@@ -607,8 +608,321 @@ export const blogPosts: BlogPost[] = [
         ],
       },
     ],
+    
   },
-];
+  {
+  slug: "snow-removal-ontario-vacation",
+  metaTitle: "Snow Removal While on Vacation in Ontario: Home Guide",
+  metaDescription:
+    "Plan snow removal while on vacation in Ontario. Compare London, Kitchener and Windsor sidewalk rules, costs and insurance checks before you leave.",
+  image: "/images/snow-removal-ontario-vacation.webp",
+  imageAlt: "Snow removal while on vacation in Ontario",
+  title: "How to Manage Snow Removal While Away on Vacation",
+  publishedAt: "2026-12-29",
+  excerpt:
+    "Arrange clearing, ice control and home checks before any winter trip, and put each one in writing. In southwestern Ontario, sidewalk rules range from a 12-hour Windsor deadline to City plowing in London after 8 cm.",
+  sections: [
+    {
+      heading: "TL;DR",
+      headingLevel: "h3",
+      bulletList: [
+        "Who clears snow? Book a contractor or neighbour before leaving, with visits triggered at about 5 cm.",
+        "Ontario sidewalk rules? Windsor allows 12 hours, Kitchener 24; London’s City plows sidewalks after 8 cm.",
+        "Miss it? Kitchener can bill about $400 if a warned sidewalk stays uncleared.",
+        "Next step? Ask your insurer how often someone must check your home.",
+      ],
+    },
+    {
+      heading: "Quick Answer",
+      headingLevel: "h2",
+      paragraphs: [
+        "Snow removal while on vacation needs three things: a named person or contractor, a written visit trigger, and a home check. London averages about 13 days a year with at least 5 cm of new snow. Keep driveway snow off the road and sidewalk. Kitchener and Windsor residents must also cover public sidewalks. Ask your insurer how often someone must go inside.",
+        "Arrange clearing, ice control and home checks before any winter trip, and put each one in writing. In southwestern Ontario, sidewalk rules range from a 12-hour Windsor deadline to City plowing in London after 8 cm.",
+      ],
+    },
+    {
+      heading: "Which Vacation Snow Removal Option Works Best in Southwestern Ontario?",
+      headingLevel: "h2",
+      paragraphs: [
+        "A contractor suits most trips longer than a few days, while a reliable neighbour can cover a short one. The choice depends on your city, your driveway and how quickly someone can respond.",
+        "Three local conditions change the general advice. First, snow removal responsibilities in Ontario are set city by city. Kitchener gives owners 24 hours, and Windsor gives residential owners or tenants 12.",
+        "Second, London clears sidewalks itself after about 8 cm, though it encourages residents to shovel sooner. Your driveway and front walk remain your job.",
+        "Third, City plows can push a ridge of snow across a cleared driveway. London makes owners responsible for reopening access, and moving that snow onto the road is illegal. A single visit timed during the storm may therefore leave your entrance blocked.",
+      ],
+      table: {
+        headers: ["Option", "Best for", "Main weakness", "What to put in writing"],
+        rows: [
+          [
+            "Neighbour or friend",
+            "Short trips, small walkways",
+            "Illness or their own travel",
+            "Areas, backup person",
+          ],
+          [
+            "Pay per visit",
+            "One trip, light snow",
+            "Availability during storms",
+            "Trigger, price, photos",
+          ],
+          [
+            "Seasonal contract",
+            "Frequent or long absences",
+            "Paid even in mild winters",
+            "Trigger, salting, visit limits",
+          ],
+        ],
+      },
+      afterParagraphs: [
+        "Decision rule: if nobody can reach your home the same day, hire a contractor and name a local backup.",
+      ],
+    },
+    {
+      heading: "Key Takeaways",
+      headingLevel: "h3",
+      bulletList: [
+        "Windsor’s residential sidewalk window is 12 hours; Kitchener’s is 24.",
+        "London clears sidewalks, but your driveway is still yours.",
+        "Plow ridges can block access after a finished visit.",
+        "A backup contact matters as much as the main helper.",
+      ],
+      afterParagraphs: [
+        "Next, match your trip to the right level of cover.",
+      ],
+    },
+    {
+      heading: "When to Hire Snow Removal Services for Your Trip",
+      headingLevel: "h2",
+      paragraphs: [
+        "Hire before you leave if you will be away through likely snowfall and nobody can cover every visit. London’s January average is 3.3 days with at least 5 cm of new snow.",
+        "How often should snow be removed? Plan a visit each time the agreed trigger is reached, often 5 cm. Ice needs its own instruction, because thaw and refreeze can make a bare walk slippery without new snow.",
+      ],
+      table: {
+        headers: ["Your situation", "What can go wrong", "Action"],
+        rows: [
+          [
+            "Weekend away",
+            "One storm blocks the walk",
+            "Neighbour with written instructions",
+          ],
+          [
+            "One to two weeks",
+            "Snow packs down and freezes",
+            "Per-visit service with photo proof",
+          ],
+          [
+            "Over 30 days",
+            "Insurance conditions change",
+            "Seasonal cover and call your insurer",
+          ],
+          [
+            "Corner lot",
+            "A side sidewalk is missed",
+            "List both frontages",
+          ],
+          [
+            "Rental property",
+            "Tenant and owner each assume the other",
+            "Assign the duty in the lease",
+          ],
+        ],
+      },
+      afterParagraphs: [
+        "The main benefits of professional snow removal are a defined trigger, suitable equipment and a record of visits. A storm during your flight cannot be handled by someone who only checks messages later. A route-based seasonal agreement dispatches when snow reaches the trigger, without waiting for your call. Snow plowing and ice management includes seasonal contracts for plowing, shovelling, salting and snow hauling.",
+        "Try one check before departure. Stand at the street and mark the driveway edges, steps and drains with stakes. Then choose where snow will pile, away from the sidewalk, road and furnace vents.",
+      ],
+    },
+    {
+      heading: "Key Takeaways",
+      headingLevel: "h3",
+      bulletList: [
+        "Set a snow trigger and a separate ice trigger.",
+        "Trips over 30 days need an insurer conversation.",
+        "Corner lots and rentals need duties named.",
+        "Mark edges and pile locations before the ground is hidden.",
+      ],
+      afterParagraphs: [
+        "Next, compare what cover costs with what a gap can cost.",
+      ],
+    },
+    {
+      heading: "What Does Residential Snow Removal Cost, and What Are the Risks?",
+      headingLevel: "h2",
+      paragraphs: [
+        "One Ontario guide puts the typical snow removal cost per visit at $40 to $120. It puts seasonal snow removal contracts at $400 to $1,200. These are published ranges, not Homsify prices.",
+        "For snow removal contract vs pay per visit, compare likely visits. Using range midpoints, $800 a season equals ten visits at $80. A two-week January trip in London averages only about 1.5 days with 5 cm or more.",
+        "That suggests roughly $60 to $180 for one typical trip, before salting or extra visits. A heavy storm cycle can cost more. A winter with several trips may favour a seasonal plan.",
+      ],
+      table: {
+        headers: ["Cost or risk", "Figure", "What changes it"],
+        rows: [
+          [
+            "Driveway snow removal cost, per visit",
+            "$40 to $120",
+            "Size, depth, walkways, salt",
+          ],
+          [
+            "Seasonal contract",
+            "$400 to $1,200",
+            "Trigger, visit limits, scope",
+          ],
+          [
+            "Kitchener uncleared sidewalk",
+            "About $400",
+            "Warning ignored, City contractor sent",
+          ],
+          [
+            "Snow or ice injury claim in Ontario",
+            "60-day written notice period",
+            "Exceptions apply",
+          ],
+        ],
+      },
+      afterParagraphs: [
+        "A cleared driveway does not show whether the heat failed indoors. Frozen-pipe conditions in some policies can apply after only a few days. A home checker who finds water should shut off the main valve and call for repair. plumbing repair service covers leak repair for homes and commercial buildings.",
+        "Before leaving, have your checker locate and turn that valve once. A valve that will not move is better discovered while you are still home.",
+      ],
+    },
+    {
+      heading: "Key Takeaways",
+      headingLevel: "h3",
+      bulletList: [
+        "Ten visits is a rough break-even at midpoint prices.",
+        "One two-week trip may need only one or two visits.",
+        "Outdoor clearing does not satisfy indoor check conditions.",
+        "Get a written quote for your own driveway.",
+      ],
+      afterParagraphs: [
+        "Next, turn those numbers into a departure plan.",
+      ],
+    },
+    {
+      heading: "How Should You Plan a Winter Trip Around Snow?",
+      headingLevel: "h2",
+      paragraphs: [
+        "Start about two weeks before departure, or earlier for holiday travel. Contractor routes can fill, insurers may need time to answer, and London storms can arrive before your flight.",
+      ],
+      table: {
+        headers: ["When", "Snow removal checklist and winter property maintenance checklist"],
+        rows: [
+          [
+            "2 weeks out",
+            "Call your insurer, request quotes, confirm your city’s sidewalk rule",
+          ],
+          [
+            "1 week out",
+            "Sign the scope, mark edges, book a home checker",
+          ],
+          [
+            "2 days out",
+            "Test the heat and water valve, share access codes",
+          ],
+          [
+            "While away",
+            "Review visit photos, confirm indoor checks",
+          ],
+          [
+            "Return",
+            "Check the plow ridge, steps and vents",
+          ],
+        ],
+      },
+      afterParagraphs: [
+        "The Insurance Bureau of Canada has advised winter checks every three days during absences. Your policy sets the actual requirement, so follow its wording and log each visit.",
+        "Ask these questions before signing:",
+      ],
+      bulletList: [
+        "What snowfall depth starts a visit, and when must it finish?",
+        "Are walkways, steps, salting and the plow ridge included?",
+        "How are repeat visits during long storms billed?",
+        "What proof follows each visit?",
+      ],
+    },
+    {
+      paragraphs: [
+        "Homsify states that it is fully insured and WSIB covered, with a 2-year written workmanship warranty.",
+        "To arrange cover in London, Windsor, Kitchener, Sarnia or Chatham-Kent, call 226-386-4012 before your departure week.",
+      ],
+    },
+    {
+      heading: "Key Takeaways",
+      headingLevel: "h3",
+      bulletList: [
+        "Begin two weeks ahead.",
+        "Confirm the insurer’s check interval in writing.",
+        "Give your contractor and check each other’s numbers.",
+        "Ask for photo proof after visits.",
+      ],
+      afterParagraphs: [
+        "Next, the main points and common questions.",
+      ],
+    },
+    {
+      heading: "Full Article Key Takeaways",
+      headingLevel: "h2",
+      bulletList: [
+        "Put clearing, ice control and indoor checks in writing before leaving.",
+        "London averages about 13 days a year with 5 cm or more of new snow.",
+        "Windsor, Kitchener and London handle sidewalks differently.",
+        "A per-visit cover can suit one short trip.",
+        "Seasonal cover can suit repeated or long absences.",
+        "Over 30 days away, speak with your insurer first.",
+      ],
+    },
+    {
+      heading: "FAQs",
+      headingLevel: "h2",
+      faqs: [
+        {
+          question: "Do I need snow removal if I am away for only a week?",
+          answer:
+            "Usually, yes. Even 1 storm can block walks, show that nobody is home, or miss a sidewalk deadline. A trusted neighbour may be enough if they can respond quickly and you have a backup.",
+        },
+        {
+          question: "Who is responsible for sidewalk snow in London, Ontario?",
+          answer:
+            "The City clears residential sidewalks after about 8 cm and encourages residents to shovel. Downtown merchants and property owners have their own clearing duty under City by-law.",
+        },
+        {
+          question: "Is a seasonal contract or pay per visit better?",
+          answer:
+            "It depends on the visit count. At midpoint Ontario prices, break-even is about 10 visits. Ask whether either plan charges extra for salting, plow ridges or repeat visits during long storms.",
+        },
+        {
+          question: "Will home insurance cover frozen pipes while I travel?",
+          answer:
+            "It depends on your policy. The Insurance Bureau of Canada says many policies require notice after 30 days. Frozen-pipe conditions can apply much sooner, so ask before leaving.",
+        },
+        {
+          question: "What are useful snow removal tips for homeowners before a trip?",
+          answer:
+            "Mark driveway edges, agree on a trigger such as 5 cm and name a backup. Share access details securely, keep vents clear and ask for photos after each visit.",
+        },
+        {
+          question: "Are the rules the same elsewhere in Canada or in the US?",
+          answer:
+            "No. Rules are set locally. Edmonton, for example, warns of a $100 fine plus clearing costs. In the US, check your city code and homeowner association rules before travelling.",
+        },
+        {
+          question: "Does Homsify provide vacation snow removal?",
+          answer:
+            "Homsify offers seasonal contracts for plowing, shovelling, salting and snow hauling in 5 southwestern Ontario areas. Ask about your travel dates and one-time cover by calling 226-386-4012.",
+        },
+        {
+          question: "Is Homsify insured?",
+          answer:
+            "Homsify states that it is fully insured and WSIB covered. It also lists a 2-year written workmanship warranty. Ask for the terms that apply to snow services in your written quote.",
+        },
+      ],
+    },
+    {
+      heading: "Leaving London or southwestern Ontario this winter?",
+      headingLevel: "h3",
+      paragraphs: [
+        "Call 226-386-4012 or visit us.",
+      ],
+    },
+  ],
+},
 
 export function getAllPosts(): BlogPost[] {
   return blogPosts;
