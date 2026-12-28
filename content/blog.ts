@@ -615,7 +615,7 @@ export const blogPosts: BlogPost[] = [
   metaTitle: "Snow Removal While on Vacation in Ontario: Home Guide",
   metaDescription:
     "Plan snow removal while on vacation in Ontario. Compare London, Kitchener and Windsor sidewalk rules, costs and insurance checks before you leave.",
-  image: "/images/snow-removal-ontario-vacation.webp",
+  image: "/images/snow-removal.webp",
   imageAlt: "Snow removal while on vacation in Ontario",
   title: "How to Manage Snow Removal While Away on Vacation",
   publishedAt: "2026-12-29",
